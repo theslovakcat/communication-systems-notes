@@ -2,14 +2,13 @@
 
 ## Files
 
-| File | Contents |
-|---|---|
-| `00-Preface.pdf` | Preface, course references, and topic index |
-| `01-Basics.pdf` | Communication fundamentals and signals review |
-| `02-Density-Correlation.pdf` | Spectral density and correlation functions |
-| `03-Filters-Hilbert.pdf` | Filters and the Hilbert transform |
-
-Files will be added as they become available.
+- `00-Preface.pdf` — Preface, course references, and an overview of the available topics.
+- `01-Basics.pdf` — Communication fundamentals and a review of signals.
+- `02-Density-Correlation.pdf` — Spectral density and correlation functions.
+- `03-Filters-Hilbert.pdf` — Filters and the Hilbert transform.
+- `04-Distortion-Modulation.pdf` — Distortion and modulation, currently through conventional AM.
+- `05-DSB-SC.pdf` — DSB-SC modulation, generation, and demodulation.
+- `06-SSB-VSB-FDM.pdf` — SSB and VSB modulation, multiplexing, and AM radio reception.
 
 ## Contents
 
@@ -42,6 +41,32 @@ Files will be added as they become available.
 - Hilbert filter frequency and impulse responses
 - Properties and examples of the Hilbert transform
 - Inverse Hilbert transform and the DC component
+
+### Part 4: Distortion and Modulation
+
+- Distortionless transmission; amplitude and phase distortion
+- Equalization and multipath propagation
+- Nonlinear distortion, harmonic distortion, and companding
+- Gain, decibels, and wired and wireless channel loss
+- Bandpass signals, in-phase and quadrature components, and low-pass equivalents
+- Conventional amplitude modulation: spectrum, bandwidth, power, and efficiency
+
+### Part 5: DSB-SC Modulation and Demodulation
+
+- DSB-SC signal, spectrum, bandwidth, and envelope
+- Product, square-law, balanced, and switching modulators
+- Coherent detection and phase and frequency mismatch
+- Carrier synchronization: pilot tone, squaring loop, and phase-locked loop
+- Envelope detection and time-constant selection
+
+### Part 6: SSB, VSB, and Multiplexing
+
+- Upper and lower sideband signals and the Hilbert transform
+- Low-pass representation, SSB modulators, and coherent detection
+- Vestigial sideband filters, signal representation, and carrier transmission
+- Frequency-division and hierarchical multiplexing
+- Quadrature carrier multiplexing
+- AM radio receivers, superheterodyne operation, and image frequency
 
 ## References
 
